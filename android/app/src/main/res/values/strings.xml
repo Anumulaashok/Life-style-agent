@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LifePilot AI</string>
+    <string name="accessibility_service_description">LifePilot uses accessibility to detect your foreground app and scrolling patterns for productivity coaching. Data stays on your device.</string>
+</resources>
